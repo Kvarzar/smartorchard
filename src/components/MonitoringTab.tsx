@@ -9,11 +9,11 @@ function NdviHistogram({ byRow }: { byRow: number[] }) {
     <div>
       <div className="flex items-end gap-1.5 h-20">
         {byRow.map((v, i) => (
-          <div key={i} className="flex-1 flex flex-col items-center gap-1">
+          <div key={i} className="flex-1 self-stretch flex flex-col items-center gap-1">
             <span className="font-mono text-[9px] text-muted-foreground">{v.toFixed(2)}</span>
             <div
-              className={`w-full rounded-t-md ${v < 0.42 ? 'bg-[hsl(var(--status-warn))]' : 'bg-[hsl(var(--status-ok))]'}`}
-              style={{ height: `${(v / max) * 100}%` }}
+              className={`w-full rounded-t-md min-h-[3px] ${v < 0.42 ? 'bg-[hsl(var(--status-warn))]' : 'bg-[hsl(var(--status-ok))]'}`}
+              style={{ height: `${(v / max) * 72}%` }}
             />
           </div>
         ))}
