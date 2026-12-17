@@ -2,6 +2,10 @@
   "name": "smartorchard",
   "private": true,
   "version": "1.0.0",
+  "description": "SmartOrchard — Умный Сад: пульт капельного полива и агромониторинг с бортового компьютера",
+  "author": {
+    "name": "Kvarzar"
+  },
   "type": "module",
   "main": "main.cjs",
   "scripts": {
@@ -23,6 +27,7 @@
       "dist/**/*"
     ],
     "win": {
+      "icon": "build/icon.ico",
       "target": [
         {
           "target": "portable",

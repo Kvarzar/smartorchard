@@ -10,7 +10,7 @@ builder
       productName: "SmartOrchard",
       directories: { output: "release" },
       files: ["main.cjs", "dist/**/*"],
-      win: { target: [{ target: "portable", arch: ["x64"] }] },
+      win: { icon: "build/icon.ico", target: [{ target: "portable", arch: ["x64"] }] },
       portable: { artifactName: "SmartOrchard-${version}.${ext}" },
     },
   })
