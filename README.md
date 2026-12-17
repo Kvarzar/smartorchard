@@ -1,5 +1,13 @@
 # SmartOrchard — «Умный Сад» (прототип полевого приложения)
 
+[![Версия](https://img.shields.io/github/v/release/Kvarzar/smartorchard?style=flat-square&color=2ea44f)](https://github.com/Kvarzar/smartorchard/releases/latest)
+[![Скачиваний всего](https://img.shields.io/github/downloads/Kvarzar/smartorchard/total?style=flat-square)](https://github.com/Kvarzar/smartorchard/releases)
+[![Download .exe](https://img.shields.io/badge/Download-.exe-1f883d?style=flat-square&logo=github)](https://github.com/Kvarzar/smartorchard/releases/latest)
+[![Platform](https://img.shields.io/badge/Windows-x64-0078d6?style=flat-square&logo=windows)](https://github.com/Kvarzar/smartorchard)
+[![React](https://img.shields.io/badge/React-19-61dafb?style=flat-square&logo=react)](https://react.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178c6?style=flat-square&logo=typescript)](https://www.typescriptlang.org)
+[![Vite](https://img.shields.io/badge/Vite-7-a855f7?style=flat-square&logo=vite)](https://vite.dev)
+
 Интерактивный прототип мобильного приложения для промышленного садоводства
 в составе цифровой экосистемы SmartOrchard. Реализованы два модуля:
 
